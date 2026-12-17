@@ -1,40 +1,29 @@
 {
-  "version": "2.3.2",
+  "version": "3.0.0",
   "platforms": {
     "windows": {
       "name": "Windows",
       "status": "available",
-      "description": "The desktop browser for Windows x64. Choose the installer for automatic updates, or portable for a standalone launcher.",
+      "description": "Nivora 3.0 for Windows 10 and 11 (x64), built on Chromium. Installs for your account only — no admin prompt — and adds Start menu and desktop shortcuts.",
       "format": "Setup EXE",
-      "url": "https://github.com/ItzKuroYT/nivora-public/releases/download/v2.3.2/Nivora-Browser-Setup-2.3.2.exe",
-      "portableURL": "https://github.com/ItzKuroYT/nivora-public/releases/download/v2.3.2/Nivora-Browser-Portable-2.3.2.exe",
-      "sha256": "97fc76337a1dd0277b5e11981c1d6c74103ff1385a249a493b9e136de11f0c49",
-      "bytes": 116936317,
-      "version": "2.3.2",
-      "file": "Nivora-Browser-Setup-2.3.2.exe"
+      "url": "https://github.com/ItzKuroYT/nivora-public/releases/download/v3.0.0/Nivora-Browser-Setup-3.0.0.exe",
+      "portableURL": "",
+      "sha256": "a83c68db262b6dd1b9ad15b66d2f0b7c6ad81d9b030885a19297132b0f3d0a2d",
+      "bytes": 207992320,
+      "version": "3.0.0",
+      "file": "Nivora-Browser-Setup-3.0.0.exe"
     },
     "mac": {
       "name": "Mac",
-      "status": "available",
-      "description": "Unsigned universal desktop preview for Intel and Apple silicon. Packaged launch passed on a Mac CI runner. Not notarized; updates are manual.",
-      "url": "https://github.com/ItzKuroYT/nivora-public/releases/download/v2.3.2/Nivora-Browser-2.3.2-universal.dmg",
-      "version": "2.3.2",
-      "file": "Nivora-Browser-2.3.2-universal.dmg",
-      "bytes": 239343257,
-      "sha256": "7a97acd726f4d7d5d0cfe7598aaa24890ab8f4893275fda426623a201308e9dd",
-      "format": "DMG · Intel & Apple silicon",
-      "preview": true
+      "status": "planned",
+      "description": "Nivora 3.0 is Windows-only for now. A Chromium-based Mac build is planned. The older 2.3.2 Mac preview is still in the release history.",
+      "url": ""
     },
     "linux": {
       "name": "Linux",
-      "status": "available",
-      "description": "Linux x64 desktop preview. Use AppImage for automatic updates; a DEB package is also available in official releases. Tested in Ubuntu CI; other distributions need validation.",
-      "url": "https://github.com/ItzKuroYT/nivora-public/releases/download/v2.3.2/Nivora-Browser-2.3.2-x86_64.AppImage",
-      "format": "AppImage · x64",
-      "file": "Nivora-Browser-2.3.2-x86_64.AppImage",
-      "sha256": "24fdb2b23822fe7b9a8c31e1fef78c4e9f19f0e136d4dc4f6790e0a55a23a319",
-      "bytes": 134190296,
-      "version": "2.3.2"
+      "status": "planned",
+      "description": "Nivora 3.0 is Windows-only for now. A Chromium-based Linux build is planned. The older 2.3.2 Linux preview is still in the release history.",
+      "url": ""
     },
     "ios": {
       "name": "iOS",
